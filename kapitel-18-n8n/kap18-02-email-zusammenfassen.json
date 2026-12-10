@@ -1,0 +1,193 @@
+{
+  "id": "lk18zusammenf001",
+  "name": "Kap18 E-Mail zusammenfassen und ablegen",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "de14cff8-c725-5dcd-ace6-7408d3cfe946",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"betreff\": \"Wasserfleck an der Badezimmerdecke, Wohnung 3.2\",\n  \"absender\": \"Sandra Huber\",\n  \"text\": \"Guten Tag Frau Keller,\\n\\nseit Sonntagabend ist an der Decke in unserem Badezimmer ein dunkler Wasserfleck, etwa so groß wie ein Teller. Heute Morgen hat es zweimal getropft. Ich vermute, dass das Wasser aus der Wohnung 4.2 über uns kommt, dort wurde letzte Woche die Dusche erneuert. Den Strom im Bad habe ich vorsichtshalber ausgeschaltet.\\n\\nKönnen Sie bitte einen Sanitär vorbeischicken? Ich bin diese Woche jeden Vormittag bis 11 Uhr zu Hause, am Donnerstag den ganzen Tag. Fotos schicke ich gern nach.\\n\\nFreundliche Grüße\\nSandra Huber\\nLindenweg 8, Wohnung 3.2\\nTelefon 079 555 23 41\"\n}",
+        "options": {}
+      },
+      "id": "c6da7db8-559e-56b5-b62f-88ca381be560",
+      "name": "E-Mail",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Fasse diese E-Mail in höchstens drei Stichpunkten zusammen. Nenne danach in einer eigenen Zeile die Dringlichkeit: hoch, mittel oder niedrig.\n\nBetreff: {{ $json.betreff }}\n\n{{ $json.text }}",
+        "messages": {
+          "messageValues": [
+            {
+              "type": "SystemMessagePromptTemplate",
+              "message": "Du fasst eingehende E-Mails für die Hausverwaltung Keller zusammen. Antworte auf Deutsch, sachlich und ohne Anrede."
+            }
+          ]
+        }
+      },
+      "id": "ccede8d8-b71b-568d-9a01-966b44e3822d",
+      "name": "Zusammenfassen",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "temperature": 0,
+          "think": false,
+          "numCtx": 8192
+        }
+      },
+      "id": "46428679-39f7-5699-ab5f-2c450aa76978",
+      "name": "Ollama Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        440,
+        220
+      ],
+      "credentials": {
+        "ollamaApi": {
+          "name": "Ollama lokal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a18b0001-0000-4000-8000-000000000001",
+              "name": "betreff",
+              "value": "={{ $('E-Mail').item.json.betreff }}",
+              "type": "string"
+            },
+            {
+              "id": "a18b0001-0000-4000-8000-000000000002",
+              "name": "zusammenfassung",
+              "value": "={{ $json.text }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "44e2046b-4cca-5c9f-973b-65808d679b01",
+      "name": "Für Tabelle",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        760,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Zusammenfassungen"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "3f6879b8-755e-5585-beda-8c57e15592c9",
+      "name": "Ablegen",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        980,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "E-Mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "E-Mail": {
+      "main": [
+        [
+          {
+            "node": "Zusammenfassen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Zusammenfassen": {
+      "main": [
+        [
+          {
+            "node": "Für Tabelle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Für Tabelle": {
+      "main": [
+        [
+          {
+            "node": "Ablegen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Zusammenfassen",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

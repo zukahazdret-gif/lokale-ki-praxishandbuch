@@ -1,0 +1,116 @@
+{
+  "id": "lk18ctx8192lang1",
+  "name": "Kap18 Kontext 8192",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "46e7e5d8-001e-53ba-ab3d-128e87db8f28",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"text\": \"Protokoll der Teamsitzung vom 2. Dezember 2026, Physiotherapie am Bach\\n\\nAnwesend: Julia Brandt (Praxisleitung), Tobias Fischer, Lea Wagner (Empfang), Nina Roth, Samuel Keller, Petra Lang. Entschuldigt: Daniel Huber. Protokoll: Lea Wagner. Beginn 18.15 Uhr.\\n\\n1. Umbau und Schließung im Februar\\nJulia Brandt berichtet, dass der Vermieter den Umbau der beiden hinteren Behandlungsräume genehmigt hat. Die Arbeiten finden vom 22. bis 26. Februar 2027 statt. In dieser Woche bleibt die Praxis vollständig geschlossen, auch für Hausbesuche. Lea Wagner verschiebt bis zum 20. Dezember alle Termine aus dieser Woche und informiert die betroffenen Patientinnen und Patienten telefonisch. Die Kosten für den Umbau trägt zur Hälfte der Vermieter, der Anteil der Praxis liegt bei 18 400 Euro. Nach dem Umbau gibt es einen zusätzlichen Raum für Gruppentherapie mit Platz für sechs Personen. Beschluss: Die Schließung wird ab sofort auf der Website, am Empfang und auf dem Anrufbeantworter angekündigt.\\n\\n2. Online-Terminbuchung\\nSeit Monaten fragen Patientinnen und Patienten, ob sie Termine selbst online buchen können. Tobias Fischer hat drei Anbieter verglichen. Das Team entscheidet sich für den Anbieter mit Serverstandort in Deutschland, weil dort ein Vertrag zur Auftragsverarbeitung angeboten wird. Die Online-Buchung startet am 1. April 2027, zunächst nur für Folgetermine, nicht für Erstbefunde. Vorher prüft der externe Datenschutzberater Herr Vogel den Vertrag und die Einwilligungstexte. Die monatlichen Kosten betragen 89 Euro. Beschluss: einstimmig angenommen.\\n\\n3. Personal\\nAb dem 15. Januar 2027 verstärkt Mara Lenz das Team mit einer Teilzeitstelle von 60 Prozent. Sie bringt Erfahrung in der Lymphdrainage mit. Tobias Fischer übernimmt ihre Einarbeitung in den ersten zwei Wochen. Samuel Keller reduziert ab März auf 80 Prozent, weil er eine Weiterbildung in manueller Therapie beginnt. Die Dienstpläne für Januar und Februar erstellt Julia Brandt bis zum 18. Dezember.\\n\\n4. Hygiene\\nDas bisherige Flächendesinfektionsmittel wird nicht mehr geliefert. Petra Lang hat ein gleichwertiges Mittel bestellt, die Lieferung kommt am 10. Dezember. Die neue Einwirkzeit beträgt eine Minute statt 30 Sekunden. Eine aktualisierte Liste hängt ab der nächsten Woche im Pausenraum und in jedem Behandlungsraum. Alle bestätigen bis Ende Dezember mit ihrer Unterschrift, dass sie die neue Liste gelesen haben.\\n\\n5. Fortbildungen 2027\\nFür Fortbildungen stehen im kommenden Jahr 1 200 Euro pro Person zur Verfügung. Anträge gehen bis zum 31. Januar 2027 an Julia Brandt. Nina Roth möchte einen Kurs in Sportphysiotherapie besuchen, Petra Lang einen Kurs zur Behandlung von Kiefergelenksbeschwerden. Beide Anträge werden grundsätzlich befürwortet. Gemeinsame Teamfortbildung ist ein halber Tag zum Thema Sturzprävention im Alter, voraussichtlich im Mai.\\n\\n6. Geräte\\nDas Laufband im Trainingsraum ist seit dem 25. November defekt. Die Reparatur ist bestellt und kostet 650 Euro, der Techniker kommt am 9. Dezember. Bis dahin entfallen die Laufbandeinheiten, Ausweichübungen hat Samuel Keller vorbereitet. Für 2027 wird geprüft, ob ein zweites Therapiefahrrad angeschafft wird. Angebote holt Nina Roth bis Ende Februar ein.\\n\\n7. Abrechnung\\nBei den Rezepten gibt es einen Rückstand von etwa 40 Verordnungen, die noch nicht abgerechnet sind. Grund sind fehlende Unterschriften auf den Rückseiten. Alle Therapeutinnen und Therapeuten kontrollieren ab sofort am Ende jeder Behandlungsserie, ob die Unterschriften vollständig sind. Lea Wagner arbeitet den Rückstand bis zum 23. Dezember auf. Rezepte mit Fehlern legt sie in das rote Fach am Empfang.\\n\\n8. Rückmeldungen von Patientinnen und Patienten\\nDie Umfrage im November hat 74 Antworten ergeben. Gelobt werden die Freundlichkeit und die Erklärungen zu den Hausaufgaben. Kritisiert werden Wartezeiten am Nachmittag und fehlende Parkplätze. Ziel ist, dass niemand länger als zehn Minuten nach der vereinbarten Zeit warten muss. Dafür werden ab Januar zwischen 15 und 18 Uhr nach jedem dritten Termin fünf Minuten Puffer eingeplant.\\n\\n9. Telefon und Erreichbarkeit\\nAm Vormittag ist der Empfang oft nicht erreichbar, weil Lea Wagner gleichzeitig Patientinnen und Patienten anmeldet. Ab dem 4. Januar 2027 gilt eine feste Telefonzeit von 8 bis 11 Uhr und von 14 bis 16 Uhr. Außerhalb dieser Zeiten läuft der Anrufbeantworter mit einem Hinweis auf die Online-Buchung. Nina Roth übernimmt am Dienstag und Donnerstag die Telefonzeit am Nachmittag. Die Ansage auf dem Anrufbeantworter spricht Julia Brandt bis zum 22. Dezember neu auf.\\n\\n10. Notfallplan\\nDie Erste-Hilfe-Schulung liegt bei vier Teammitgliedern mehr als zwei Jahre zurück. Petra Lang organisiert einen Auffrischungskurs für das ganze Team am Samstag, 23. Januar 2027, von 9 bis 13 Uhr in der Praxis. Der Defibrillator im Flur wurde im Oktober geprüft, die Elektroden laufen im Juni 2027 ab und werden rechtzeitig ersetzt. Der Notfallkoffer wird künftig jeden ersten Montag im Monat kontrolliert, zuständig ist Samuel Keller.\\n\\n11. Zusammenarbeit mit der Hausarztpraxis Dr. Albers\\nDie Hausarztpraxis im ersten Stock möchte enger zusammenarbeiten. Geplant ist eine gemeinsame Sprechstunde für Rückenschmerzen einmal im Monat. Julia Brandt führt dazu am 14. Januar 2027 ein Gespräch mit Dr. Albers. Wichtig ist dem Team, dass Befunde nur mit schriftlicher Einwilligung der Patientinnen und Patienten ausgetauscht werden. Eine Vorlage für die Einwilligung prüft ebenfalls Herr Vogel.\\n\\n12. Praktikum\\nVom 1. März bis 30. April 2027 absolviert Emma Schulz von der Berufsfachschule ein Praktikum in der Praxis. Betreuerin ist Nina Roth. Emma Schulz darf nur unter Aufsicht behandeln und nimmt an den Teamsitzungen teil. Für sie wird ein eigener Spind im Umkleideraum frei gemacht.\\n\\n13. Wäsche und Reinigung\\nDer Wäschedienst holt die Handtücher künftig zweimal pro Woche ab, am Montag und am Donnerstag. Die Reinigungsfirma hat ihren Preis um sechs Prozent erhöht. Das Team ist mit der Reinigung zufrieden, deshalb bleibt der Vertrag bestehen. Die Liegen werden weiterhin nach jeder Behandlung von der Therapeutin oder dem Therapeuten selbst desinfiziert.\\n\\n14. Materialbestellung\\nBestellungen für Tapes, Massageöl und Übungsbänder laufen ab Januar nur noch über Petra Lang. Wer etwas braucht, trägt es in die Liste an der Bürotür ein. Bestellt wird jeweils am Freitag. Größere Anschaffungen über 300 Euro brauchen die Zustimmung der Praxisleitung.\\n\\n15. Jahresgespräche\\nJulia Brandt führt die Jahresgespräche im Februar und März. Die Termine verteilt sie bis Mitte Januar. Jede und jeder bereitet drei Punkte vor: was gut lief, was schwierig war und welche Fortbildung gewünscht ist.\\n\\n16. Datenschutz im Alltag\\nHerr Vogel hat bei seinem Besuch im November drei Punkte bemängelt. Erstens liegen am Empfang manchmal Verordnungen offen sichtbar auf dem Tresen. Zweitens sind die Bildschirme in den Behandlungsräumen nicht gesperrt, wenn niemand im Raum ist. Drittens werden Terminbestätigungen teilweise per Kurznachricht vom privaten Handy verschickt. Ab sofort kommen Verordnungen direkt in die abschließbare Ablage, die Bildschirme sperren sich nach zwei Minuten automatisch, und Kurznachrichten an Patientinnen und Patienten gehen nur noch über das Praxishandy. Eine kurze Datenschutzschulung für alle findet am 27. Januar 2027 um 18 Uhr statt.\\n\\n17. Website und Bewertungen\\nAuf der Website stehen noch die Öffnungszeiten vom Sommer. Tobias Fischer aktualisiert sie bis zum 15. Dezember und ergänzt einen Hinweis auf die Schließung im Februar. Im Internet gibt es inzwischen 38 Bewertungen mit einem Durchschnitt von 4,6 Sternen. Auf negative Bewertungen antwortet nur die Praxisleitung, und zwar ohne Angaben zur Behandlung. Patientinnen und Patienten werden nicht aktiv um Bewertungen gebeten.\\n\\n18. Hausbesuche\\nDie Zahl der Hausbesuche ist im Herbst auf durchschnittlich 14 pro Woche gestiegen. Das Praxisauto ist an zwei Tagen doppelt verplant. Ab Januar werden Hausbesuche nur noch am Montag, Mittwoch und Freitag vergeben, jeweils zwischen 8 und 12 Uhr. Wer mit dem eigenen Auto fährt, bekommt 30 Cent pro Kilometer erstattet und trägt die Fahrten in das Fahrtenbuch am Empfang ein. Neue Hausbesuche außerhalb des Stadtgebiets nimmt die Praxis vorerst nicht mehr an. Bestehende Patientinnen und Patienten werden weiter betreut. Julia Brandt prüft bis Ende März, ob sich ein zweites, kleines Praxisauto lohnt. Dafür sammelt Lea Wagner bis Ende Februar die Fahrtenbücher aus.\\n\\n19. Weihnachtsessen\\nDas Weihnachtsessen findet am Freitag, 18. Dezember, um 19 Uhr im Restaurant Krone statt. Die Praxis übernimmt Essen und alkoholfreie Getränke. Anmeldung bis zum 11. Dezember bei Petra Lang, auch für Begleitpersonen.\\n\\n20. Verschiedenes\\nDie Schlüssel für den neuen Nebeneingang werden am 7. Dezember ausgegeben. Wer einen Schlüssel verliert, meldet das sofort der Praxisleitung. Samuel Keller weist darauf hin, dass die Fahrräder des Teams nicht mehr vor dem Haupteingang abgestellt werden dürfen, sondern im Hof.\\n\\nNächste Sitzung: Mittwoch, 13. Januar 2027, 18.15 Uhr. Ende der Sitzung 19.40 Uhr.\"\n}",
+        "options": {}
+      },
+      "id": "1e195fdf-26f8-5c69-b3e4-dc2280bce29b",
+      "name": "Protokoll",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Fasse dieses Protokoll in sechs Stichpunkten zusammen. Nenne alle Termine und Beschlüsse.\n\n{{ $json.text }}",
+        "messages": {
+          "messageValues": [
+            {
+              "type": "SystemMessagePromptTemplate",
+              "message": "Du fasst Protokolle für ein kleines Team zusammen. Antworte auf Deutsch."
+            }
+          ]
+        }
+      },
+      "id": "f62894e3-f49a-5145-9c3c-1ec1432a7c1d",
+      "name": "Zusammenfassen",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "temperature": 0,
+          "think": false,
+          "numCtx": 8192
+        }
+      },
+      "id": "fb0c5fd3-6763-5e09-9e8b-50a69cb5b845",
+      "name": "Ollama Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        440,
+        220
+      ],
+      "credentials": {
+        "ollamaApi": {
+          "name": "Ollama lokal"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Protokoll",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Protokoll": {
+      "main": [
+        [
+          {
+            "node": "Zusammenfassen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Zusammenfassen",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

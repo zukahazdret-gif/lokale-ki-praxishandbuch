@@ -1,0 +1,64 @@
+{
+  "id": "lk18tabelleanlg1",
+  "name": "Kap18 Tabelle anlegen",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "88aefc33-6049-5329-af9e-8f5a33642cde",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "Zusammenfassungen",
+        "columns": {
+          "column": [
+            {
+              "name": "betreff",
+              "type": "string"
+            },
+            {
+              "name": "zusammenfassung",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "7fa110b9-071b-5b1e-bd49-665123064355",
+      "name": "Tabelle anlegen",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Tabelle anlegen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,44 @@
+Herkunft und Lizenz von flux2_klein_api.json
+============================================
+
+flux2_klein_api.json ist kein eigenes Werk dieser Ablage. Die Datei ist der
+Workflow im API-Format, den ComfyUI v0.47.0 mit "Export (API)" aus der
+offiziellen Vorlage "FLUX.2 [Klein] 4B: Text to Image" erzeugt hat:
+Datei templates/image_flux2_klein_text_to_image.json im Repository
+https://github.com/Comfy-Org/workflow_templates, auf dem Testrechner aus
+dem Python-Paket comfyui-workflow-templates-json 0.1.148 (Dezember 2026).
+
+Aus der Vorlage stammen die Knoten der destillierten Fassung mit ihren
+Verbindungen, Titeln und Werten (Sampler euler, 4 Schritte, CFG 1,
+1024 x 1024 Pixel, Seed, Dateipräfix "Flux2-Klein"). Geändert wie in
+Kapitel 14 des Buches: die Modelldatei flux-2-klein-4b-fp8.safetensors
+und der Prompt. bild.py ersetzt Prompt und Seed bei jedem Aufruf.
+
+Die Vorlagen stehen unter der MIT-Lizenz von Comfy Org. Für diese Datei
+gilt deshalb der folgende Hinweis. Er muss bei jeder Weitergabe der Datei
+dabeibleiben. Die beiden Änderungen stehen unter der MIT-Lizenz dieser
+Ablage (LICENSE). ComfyUI selbst (GPL-3.0) ist nicht Teil dieser Ablage.
+
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2023-present Comfy Org
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

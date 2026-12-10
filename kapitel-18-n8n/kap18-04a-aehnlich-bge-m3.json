@@ -1,0 +1,220 @@
+{
+  "id": "lk18aehnlichbge1",
+  "name": "Kap18 Ähnliche Texte bge-m3",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "2b8435fe-93e3-5ab4-bc4c-ed4df1e3bc00",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"texte\": [\n    \"Der Mietvertrag kann von beiden Seiten mit einer Frist von drei Monaten zum Monatsende gekündigt werden.\",\n    \"Die Gasheizung muss einmal im Jahr von einem Fachbetrieb gewartet werden, sonst erlischt die Herstellergarantie.\",\n    \"Urlaub beantragst du spätestens vier Wochen vorher über das Personalportal; die Teamleitung gibt ihn frei.\",\n    \"Fahrten mit dem eigenen Auto werden mit 30 Cent pro gefahrenem Kilometer erstattet, Belege bitte beilegen.\",\n    \"Kundendaten dürfen nur auf Firmengeräten gespeichert und nie an private E-Mail-Adressen weitergeleitet werden.\",\n    \"Rechnungen sind innerhalb von 30 Tagen ohne Abzug zu bezahlen, bei Zahlung in 10 Tagen gibt es 2 Prozent Skonto.\",\n    \"Wer sein Kennwort vergessen hat, klickt auf der Anmeldeseite auf den Link und bekommt eine Mail zum Zurücksetzen.\",\n    \"Mitarbeitende dürfen bis zu zwei Tage pro Woche von zu Hause arbeiten, wenn die Aufgaben es zulassen.\",\n    \"Für den Fernseher gilt eine Garantie von zwölf Monaten ab Kaufdatum; der Kassenbeleg ist der Nachweis.\",\n    \"Die Anmeldung für einen Kita-Platz sollte mindestens sechs Monate vor dem gewünschten Starttermin erfolgen.\",\n    \"Altpapier wird jeden zweiten Dienstag abgeholt; die blaue Tonne muss bis 6 Uhr an der Straße stehen.\",\n    \"Bei Krankheit meldest du dich vor Arbeitsbeginn telefonisch ab und reichst ab dem dritten Tag ein Attest ein.\"\n  ]\n}",
+        "options": {}
+      },
+      "id": "effa2d0b-4f4d-5339-99da-3e314260668b",
+      "name": "Textbausteine",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "texte",
+        "options": {}
+      },
+      "id": "b4e1572a-58b9-54d4-ae4e-68641373bf0e",
+      "name": "Einzeln",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "memoryKey": {
+          "__rl": true,
+          "mode": "id",
+          "value": "lk18_bge"
+        },
+        "clearStore": true
+      },
+      "id": "bff9e403-e435-5f02-8600-4376b83fd355",
+      "name": "Speichern",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "typeVersion": 1.4,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "bge-m3"
+      },
+      "id": "2742293f-1c17-5686-8a5f-e0a05c8ff670",
+      "name": "Embeddings Ollama",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOllama",
+      "typeVersion": 1,
+      "position": [
+        600,
+        220
+      ],
+      "credentials": {
+        "ollamaApi": {
+          "name": "Ollama lokal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonMode": "expressionData",
+        "jsonData": "={{ $json.texte }}",
+        "options": {}
+      },
+      "id": "7d606a1b-456a-54a6-9399-2ba750846025",
+      "name": "Default Data Loader",
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        760,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "load",
+        "memoryKey": {
+          "__rl": true,
+          "mode": "id",
+          "value": "lk18_bge"
+        },
+        "prompt": "Wie viel Geld bekomme ich, wenn ich mit meinem Wagen zum Kunden fahre?",
+        "topK": 3
+      },
+      "id": "4f5069c7-77c3-588e-af6b-5ff6e35b7d39",
+      "name": "Suchen",
+      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "typeVersion": 1.4,
+      "position": [
+        980,
+        0
+      ],
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "model": "bge-m3"
+      },
+      "id": "9af11e00-4586-584e-9157-7c21e5e3f2c0",
+      "name": "Embeddings Ollama1",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOllama",
+      "typeVersion": 1,
+      "position": [
+        980,
+        220
+      ],
+      "credentials": {
+        "ollamaApi": {
+          "name": "Ollama lokal"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Textbausteine",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Textbausteine": {
+      "main": [
+        [
+          {
+            "node": "Einzeln",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Einzeln": {
+      "main": [
+        [
+          {
+            "node": "Speichern",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Speichern": {
+      "main": [
+        [
+          {
+            "node": "Suchen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Ollama": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Speichern",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader": {
+      "ai_document": [
+        [
+          {
+            "node": "Speichern",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Ollama1": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Suchen",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

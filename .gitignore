@@ -1,0 +1,41 @@
+# Umgebung und Geheimnisse, NIEMALS hochladen
+.env
+.env.*
+!.env.example
+*.local
+*.local.json
+
+# Modelle und große Dateien (lädst du selbst, siehe Buch)
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+hf-home/
+adapter/
+eingebacken/
+llama.cpp-*/
+
+# Ausgaben der Skripte
+index.json
+ergebnisse/
+belege.csv
+belege.json
+*.wav
+*.m4a
+
+# Python und Node.js
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*-env/
+node_modules/
+
+# Logs
+*.log
+
+# Editor und Betriebssystem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
