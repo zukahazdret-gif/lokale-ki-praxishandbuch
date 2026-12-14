@@ -2,7 +2,10 @@
 
 Diese Ablage gehört zum Buch „Lokale KI: Das Praxishandbuch“ von Hazdret Zuka. Sie enthält die Skripte, Modelfiles, Konfigurationen und n8n-Workflows, die das Buch zeigt, alle Befehle zum Kopieren und frei erfundene Beispieldaten. Du musst also nichts abtippen.
 
-Das Buch erscheint als Taschenbuch und als Kindle-Ausgabe bei Amazon. Die Links folgen hier, sobald beide Ausgaben erschienen sind.
+Das Buch gibt es als Taschenbuch und als Kindle-Ausgabe bei Amazon:
+
+- Taschenbuch: https://www.amazon.de/dp/B0HVKCMG1C
+- Kindle: https://www.amazon.de/dp/B0HVK8YHX9
 
 ## Stand
 
@@ -145,7 +148,8 @@ Hast du einen Fehler gefunden oder läuft ein Befehl mit einer neueren Version n
 
 Wenn dir das Buch geholfen hat, schreib ein paar Sätze als Bewertung bei Amazon. Das Buch erscheint im Selbstverlag, ob andere es finden, hängt vor allem an diesen Bewertungen.
 
-Die Links zur Bewertung folgen hier, sobald das Buch erschienen ist.
+- Bewertung zum Taschenbuch: https://www.amazon.de/review/create-review?asin=B0HVKCMG1C
+- Bewertung zur Kindle-Ausgabe: https://www.amazon.de/review/create-review?asin=B0HVK8YHX9
 
 Fehler im Buch meldest du am besten als Issue, siehe oben. Dort werden sie korrigiert und im Changelog vermerkt.
 
